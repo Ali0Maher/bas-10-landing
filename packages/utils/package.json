@@ -1,0 +1,16 @@
+{
+    "name": "@bas10/utils",
+    "version": "1.0.0",
+    "private": true,
+    "main": "./index.ts",
+    "types": "./index.ts",
+    "devDependencies": {
+        "@bas10/tsconfig": "workspace:*",
+        "next": "14.1.0",
+        "tslib": "2.6.0",
+        "typescript": "5.4.5"
+    },
+    "peerDependencies": {
+        "next": "14.0.0"
+    }
+}

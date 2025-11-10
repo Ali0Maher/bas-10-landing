@@ -1,0 +1,25 @@
+{
+    "version": "1.0.0",
+    "name": "bas10",
+    "private": true,
+    "workspaces": [
+        "apps/*",
+        "packages"
+    ],
+    "scripts": {
+        "prepare": "husky install",
+        "lint": "turbo run lint",
+        "dev": "turbo run dev --filter=landing... --no-cache",
+        "build": "turbo run build",
+        "build:apps": "turbo run build --filter=landing...",
+        "format:check": "turbo run format:check"
+    },
+    "devDependencies": {
+        "@tolgee/cli": "2.1.5",
+        "cross-env": "7.0.3",
+        "husky": "8.0.3",
+        "prettier": "2.8.8",
+        "turbo": "2.0.5"
+    },
+    "packageManager": "pnpm@9.5.0"
+}

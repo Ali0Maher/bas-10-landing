@@ -1,0 +1,9 @@
+.nav-link a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar {
+    z-index: 1000;
+    height: 74px;
+}

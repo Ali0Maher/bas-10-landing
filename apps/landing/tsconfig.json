@@ -1,0 +1,17 @@
+{
+  "extends": "@bas10/tsconfig/nextjs.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "src/*"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "tolgee.d.ts",
+    "**/*.ts",
+    "**/*.tsx"
+  ]
+}
